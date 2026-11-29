@@ -1,0 +1,36 @@
+{
+  "id": "priority-limits",
+  "displayName": "Priority Concurrency",
+  "description": "Starts urgent threads first when concurrency limits are full. Set P0–P9 rules for a thread, project, section, title, or origin plugin; aging lifts long waiters so background work still runs. Every decision is explainable, and shadow mode logs what would happen before anything waits.",
+  "icon": {
+    "url": "./icons/priority-limits-9eb82248.svg"
+  },
+  "screenshots": [
+    "./screenshots/priority-limits/overview.png",
+    "./screenshots/priority-limits/rules.png",
+    "./screenshots/priority-limits/queue.png"
+  ],
+  "overview": "./overview/priority-limits.md",
+  "tags": [
+    "concurrency",
+    "priority",
+    "queue",
+    "scheduling",
+    "limits",
+    "threads",
+    "aging",
+    "shadow-mode"
+  ],
+  "author": {
+    "name": "Denis",
+    "github": "dudubuntu",
+    "url": "https://github.com/dudubuntu"
+  },
+  "category": "tasks-and-workflows",
+  "source": {
+    "git": {
+      "url": "https://github.com/dudubuntu/bb-plugin-priority-limits.git",
+      "range": "^0.2.0"
+    }
+  }
+}
